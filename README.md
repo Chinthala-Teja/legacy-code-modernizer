@@ -233,7 +233,7 @@ Planned future work includes:
 ## Clone Repository
 
 ```bash
-git clone https://github.com/your-username/graph-rag-java-modernizer.git
+git clone https://github.com/Chinthala-Teja/legacy-code-modernizer.git
 cd graph-rag-java-modernizer
 ```
 
